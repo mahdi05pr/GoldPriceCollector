@@ -1,1 +1,2 @@
 "# GoldPriceCollector" 
+"# GoldPriceCollector" 
